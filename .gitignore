@@ -1,0 +1,31 @@
+# Flutter/Dart .gitignore
+# Exclude build outputs and generated files
+build/
+.dart_tool/
+.packages
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.idea/
+*.iml
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
+*.class
+*.jar
+*.war
+*.ear
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sublime-workspace
+*.sublime-project
+*.vscode/
+
+# Exclude screenshots and widget tree images from being ignored
+!**/screenshot*
+!**/widget_tree*
